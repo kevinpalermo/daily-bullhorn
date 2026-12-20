@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Daily Bullhorn</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=4">
+</head>
+<body>
+
+<div class="utility">
+  <div class="wrap">
+    <span id="today"></span>
+    <a class="subscribe" href="https://venmo.com/u/Kevin-Palermo" target="_blank" rel="noopener">Subscribe</a>
+  </div>
+</div>
+
+<header class="mast">
+  <div class="wrap">
+    <a href="index.html" class="logo" aria-label="The Daily Bullhorn">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M4 26 L30 18 L58 4 L58 60 L30 46 L4 38 Z M12 40 L20 40 L24 58 L16 58 Z"/></svg>
+      The Daily Bullhorn
+    </a>
+    <p class="tagline">“All the news that's fit to scream at your nephew.”</p>
+  </div>
+</header>
+
+<main>
+  <div class="wrap layout">
+    <article class="lead">
+      <img src="images/arachnoman-cab.webp" width="1672" height="941" alt="Arachnoman">
+      <h1>Arachnoman Rampages Through New York</h1>
+      <p>Masked menace vandalizes lower Manhattan in crazed delirium, causing millions of dollars in property damage. His defenders say the majority of the damage was actually caused by Dr. Explosives, who Arachnoman was chasing through the streets. These defenders are dumb and wrong.</p>
+      <div class="byline">By G. Gordon Charleston</div>
+    </article>
+
+    <aside class="side">
+      <section class="popular">
+        <h2>Popular Articles</h2>
+        <ol>
+          <li>Arachnoman forcibly kidnaps baby from burning building -- and makes it CRY!!!</li>
+          <li>Arachnoman stops bank robbery in Washington Heights, but doesn't stop bank robbery at same time in Murray Hill. DOUBLE STANDARD, MUCH???</li>
+          <li>Arachnoman eats a turkey on rye...with NO MAYO??? SICK FREAK!!!!</li>
+        </ol>
+      </section>
+
+      <div class="ad">
+        <img src="images/jackie-scanlon-ad.webp" width="1374" height="1145"
+             alt="Did your ex-wife get the kids just because you're a bad father? Jackie Scanlon will fight for YOU!">
+      </div>
+    </aside>
+  </div>
+</main>
+
+<footer>
+  <div class="logo">The Daily Bullhorn</div>
+  <a class="careers" href="careers.html">Careers</a>
+</footer>
+
+<script>
+  document.getElementById('today').textContent = new Date().toLocaleDateString('en-US',
+    { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
+</script>
+</body>
+</html>

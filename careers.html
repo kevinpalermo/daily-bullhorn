@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Careers | The Daily Bullhorn</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Oswald:wght@500;700&family=Source+Sans+3:ital,wght@0,400;0,600;1,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css?v=4">
+</head>
+<body>
+
+<div class="utility">
+  <div class="wrap">
+    <span id="today"></span>
+    <a class="subscribe" href="https://venmo.com/u/Kevin-Palermo" target="_blank" rel="noopener">Subscribe</a>
+  </div>
+</div>
+
+<header class="mast">
+  <div class="wrap">
+    <a href="index.html" class="logo" aria-label="The Daily Bullhorn">
+      <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M4 26 L30 18 L58 4 L58 60 L30 46 L4 38 Z M12 40 L20 40 L24 58 L16 58 Z"/></svg>
+      The Daily Bullhorn
+    </a>
+    <p class="tagline">“All the news that's fit to scream at your nephew.”</p>
+  </div>
+</header>
+
+<main>
+  <div class="wrap careers-page">
+    <h1>Careers</h1>
+    <article class="posting">
+      <h2>Freelance Photographer</h2>
+
+      <!-- Video goes here. When it's ready, replace the empty box with:
+           <video src="videos/YOUR-VIDEO.mp4" controls playsinline></video> -->
+      <div class="video-slot" aria-hidden="true"></div>
+
+      <p class="pitch">ARE YOU AN ENTERPRISING INDIVIDUAL WILLING TO WORK LONG HOURS FOR LOW PAY? THEN YOU'RE JUST WHAT THE DAILY BULLHORN IS LOOKING FOR.</p>
+      <p>The Daily Bullhorn, a respected publication, is looking for a freelance photographer to deliver photos of the masked menace known as Arachnoman. For more details, see the video above.</p>
+    </article>
+  </div>
+</main>
+
+<footer>
+  <div class="logo">The Daily Bullhorn</div>
+  <a class="careers" href="careers.html">Careers</a>
+</footer>
+
+<script>
+  document.getElementById('today').textContent = new Date().toLocaleDateString('en-US',
+    { weekday: 'long', month: 'long', day: 'numeric', year: 'numeric' });
+</script>
+</body>
+</html>
